@@ -1,9 +1,9 @@
-import Homepage from "./components/pages/section1/Homepage";
-import Navbar from "./components/pages/section1/Navbar";
-import Section2 from "./components/pages/section2/section2";
-import Section3 from "./components/pages/section3/Section3";
-import Section4 from "./components/pages/section4/section4";
-import Section5 from "./components/pages/section5/Section5";
+import Homepage from "./pages/section1/Homepage";
+import Navbar from "./pages/section1/Navbar";
+import Section2 from "./pages/section2/section2";
+import Section3 from "./pages/section3/Section3";
+import Section4 from "./pages/section4/section4";
+import Section5 from "./pages/section5/Section5";
 
 const App = () => (
   <div className="bg-gray-950 text-white h-screen w-full flex flex-wrap ">
